@@ -19,18 +19,10 @@ const VIDEO_PRESETS = {
 };
 
 const releaseFallback = {
-  version: "v1.1.04",
-  size: "41.6 MB",
-  date: "2026-11-04",
-  notes: `### Changelog
-**功能新增**
-- 新增 KPS 计数器，可按键盘、鼠标或两者统计，并自定义显示模板和对齐方式。
-- 新增 Hitbox 输入模式，支持十二键与摇杆 + 八键面板、键盘输出型和手柄输出型。
-- 键内动效新增扫描、霓虹、蓄能、裂纹和波动；键外动效新增光环、电弧、余烬和流星。
-- 鼠标位移点与独立位移指示器支持拖尾。
-- 修复启动时默认选中控件、删除后自动选中其它控件，以及鼠标侧键背景不显示的问题。
-- 修复个性化提示裁切和颜色选择器消失，关闭背景与外框后不再显示低可读性提示。
-- 优化大量控件预设的打开、切换与重绘性能，减少卡顿。`
+  version: "v1.1.06",
+  size: "41.4 MB",
+  date: "2026-12-03",
+  notes: `更新说明请前往 GitHub Release 查看。`
 };
 
 function formatBytes(bytes) {
@@ -519,7 +511,7 @@ async function setupLatestRelease() {
     return;
   }
 
-  const cacheKey = "pa-keystroke-release-v4";
+  const cacheKey = "pa-keystroke-release-v6";
   const cached = sessionStorage.getItem(cacheKey);
   if (cached) {
     try {

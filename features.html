@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="PA Keystroke 功能：键盘、鼠标、手柄和 Hitbox 实时反馈，KPS 计数器、多层瀑布流、分键动效与自动识别，并支持 OBS 窗口捕获。">
+  <meta name="description" content="PA Keystroke 功能：键盘、鼠标、手柄和 Hitbox 实时反馈，KPS 计数器、多层瀑布流、分键动效、本机 / 推流覆盖层独立隐藏，并支持 OBS 窗口捕获。">
   <meta property="og:title" content="PA Keystroke 功能">
-  <meta property="og:description" content="实时显示键盘、鼠标和 Xbox 兼容手柄操作。">
+  <meta property="og:description" content="实时显示键盘、鼠标和 Xbox 兼容手柄操作，本机与推流覆盖层可分别隐藏。">
   <meta property="og:url" content="https://pa-keystroke.github.io/PA-Keystroke-Web/features.html">
   <title>功能 - PA Keystroke</title>
   <link rel="canonical" href="https://pa-keystroke.github.io/PA-Keystroke-Web/features.html">
@@ -20,7 +20,7 @@
   <script src="assets/supabase-config.js?v=20261001-4" defer></script>
   <script src="assets/preset-store.js?v=20261117-1" defer></script>
   <script src="assets/auth-header.js?v=20261002-3" defer></script>
-  <script src="assets/main.js?v=20261104-2" defer></script>
+  <script src="assets/main.js?v=20261203-1" defer></script>
 </head>
 <body data-page="features">
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -165,11 +165,35 @@
               <li>支持 Windows 10 窗口捕获方式</li>
               <li>可自由裁剪显示范围</li>
               <li>锁定后鼠标点击自动穿透</li>
+              <li>本机与推流覆盖层可分别隐藏</li>
+              <li>隐藏 / 显示带渐隐渐显动画</li>
+              <li>关闭并重新打开 OBS 后仍可继续捕获</li>
             </ul>
             <a class="text-link reveal" href="wiki.html#obs">查看 OBS 设置方法 <i data-lucide="arrow-right" aria-hidden="true"></i></a>
           </div>
           <div class="feature-media reveal">
             <img src="assets/screenshots/09-obs-window-capture.png" alt="在 OBS 中选择 PA Keystroke Overlay" width="900" height="491" loading="lazy">
+          </div>
+        </article>
+
+        <article class="feature-block" data-reveal-group>
+          <div class="feature-copy">
+            <p class="section-label reveal">覆盖层控制</p>
+            <h3 class="reveal">本机与推流，分别隐藏。</h3>
+            <p class="reveal">本机覆盖层只影响你眼前的画面，推流覆盖层只影响 OBS 捕获。两者可以独立开关，也可以同时隐藏；切换时使用渐隐渐显，不会突然闪断。</p>
+            <ul class="feature-list reveal">
+              <li>隐藏本机：屏幕上看不到，OBS 仍正常显示</li>
+              <li>隐藏推流：OBS 中变透明，本机仍可继续查看</li>
+              <li>两个开关可单独使用，也可同时开启</li>
+              <li>隐藏 / 显示使用渐隐渐显动画</li>
+              <li>全局快捷键在窗口外也能触发</li>
+              <li>缩放时可选择按键绝对位置或边缘位置</li>
+              <li>独占全屏遮挡时，将游戏切换为无边框全屏</li>
+            </ul>
+            <a class="text-link reveal" href="wiki.html#overlay">查看覆盖层设置 <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="feature-media reveal">
+            <img src="assets/screenshots/02-overlay-keyboard.png" alt="PA Keystroke 键盘覆盖层" width="844" height="340" loading="lazy">
           </div>
         </article>
       </div>
