@@ -195,6 +195,8 @@
           </ol>
           <p>序列式监听会按按键按下的顺序记录组合键，每组组合在控件中依次排列。</p>
           <p>直接点击“自定义按键”输入框会自动把筛选切换为自定义，不需要先回到上方下拉。</p>
+          <p>手柄模式和 Hitbox 模式的“＋ 添加”菜单还分别提供“手柄序列式监听”和“Hitbox 序列式监听”。它们同样按对应设备的按键顺序记录组合，筛选只有“全部按键”和“自定义按键”，没有“仅快捷键”和“监听鼠标行为”。</p>
+          <p>自定义输入格式：手柄可填 <code>gp_a, gp_b, gp_lt</code>（也支持 <code>A, B, LT</code>）；Hitbox 可填 <code>action_1, left</code>（也支持 <code>A, ←</code>）。手柄与 Hitbox 序列只记录各自设备的输入，不响应键盘事件。</p>
         </section>
 
         <section class="wiki-section" id="add-mouse">
@@ -295,7 +297,7 @@
           <p>整只手柄会显示 A、B、X、Y、LB、RB、LT、RT、十字方向键、View、Xbox、Menu 和左右摇杆。</p>
 
           <h3>添加独立手柄控件</h3>
-          <p>在手柄模式的“＋ 添加”菜单中，可以分别选择“手柄按键”“摇杆”“扳机”和“文本”。添加后可以单独调整位置、尺寸和显示名称。</p>
+          <p>在手柄模式的“＋ 添加”菜单中，可以分别选择“手柄按键”“摇杆”“扳机”“文本”和“手柄序列式监听”。添加后可以单独调整位置、尺寸和显示名称。</p>
 
           <h3>手柄布局与显示名称</h3>
           <p>手柄模式（以及自动识别模式）下，模式切换和预设选择器旁边会出现“手柄布局”选择器，可切换 Xbox、PS、Switch 三种排布。</p>
@@ -312,7 +314,7 @@
           <h2>添加 Hitbox 控件</h2>
           <ol class="step-list compact">
             <li><span>1</span><div><strong>切换 Hitbox 输入</strong><p>在输入模式选择器中选择“Hitbox 输入”，或按 <code>F4</code>。</p></div></li>
-            <li><span>2</span><div><strong>添加面板或独立控件</strong><p>点击“＋ 添加”，选择 Hitbox 面板、Hitbox 按键、Hitbox 摇杆或文本。</p></div></li>
+            <li><span>2</span><div><strong>添加面板或独立控件</strong><p>点击“＋ 添加”，选择 Hitbox 面板、Hitbox 按键、Hitbox 摇杆、Hitbox 序列式监听或文本。</p></div></li>
             <li><span>3</span><div><strong>选择输出类型</strong><p>键盘输出型读取键盘按键，手柄输出型读取 XInput 手柄，并分别使用对应的绑定。</p></div></li>
             <li><span>4</span><div><strong>调整并应用</strong><p>在预览区完成布局调整，再点击“保存并应用”。</p></div></li>
           </ol>
