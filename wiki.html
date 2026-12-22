@@ -180,6 +180,7 @@
             <li><span>5</span><div><strong>保存并应用</strong><p>回到主窗口点击“保存并应用”，覆盖层才会更新。</p></div></li>
           </ol>
           <p>新建按键会先以未绑定状态加入布局。如果没有绑定实际按键就关闭编辑卡片或切换到其它控件，这个空按键会自动撤销，不会留在布局里。</p>
+          <p>新建按键默认边长为 64px，对应预览背景网格的 2×2；拖动摆放时按 32px 网格吸附，按住 Shift 可临时关闭吸附。</p>
           <p>按键按下时，控件会按“动效”卡片中选择的效果反馈。</p>
         </section>
 
@@ -331,11 +332,11 @@
           <p class="section-kicker">14</p>
           <h2>编辑已有控件</h2>
           <div class="shortcut-table" role="table" aria-label="预览区操作">
-            <div role="row"><strong role="cell">左键拖动</strong><span role="cell">自由移动控件，默认开启对齐吸附</span></div>
-            <div role="row"><strong role="cell">Shift + 左键拖动</strong><span role="cell">拖动时临时关闭对齐吸附</span></div>
+            <div role="row"><strong role="cell">左键拖动</strong><span role="cell">自由移动控件，默认吸附 32px 网格并对齐参照；拖到预览边缘会自动平移视图</span></div>
+            <div role="row"><strong role="cell">Shift + 左键拖动</strong><span role="cell">拖动时临时关闭网格与对齐吸附</span></div>
             <div role="row"><strong role="cell">Shift + 左键拖动空白区域</strong><span role="cell">矩形框选多个控件</span></div>
             <div role="row"><strong role="cell">多选模式</strong><span role="cell">开启后左键点击控件即可追加或取消选中</span></div>
-            <div role="row"><strong role="cell">拖动已选控件</strong><span role="cell">整组一起移动，并按整组包围框吸附</span></div>
+            <div role="row"><strong role="cell">拖动已选控件</strong><span role="cell">整组一起移动（按住已选控件边缘同样移动整组），并按整组包围框吸附</span></div>
             <div role="row"><strong role="cell">拖动边缘</strong><span role="cell">调整尺寸</span></div>
             <div role="row"><strong role="cell">拖动时的参照线</strong><span role="cell">表示与其它控件的边或中线对齐；出现等距标记时表示间距与已有的一致</span></div>
             <div role="row"><strong role="cell">编辑卡片</strong><span role="cell">拖动控件时，编辑卡片会跟随控件同步移动</span></div>
@@ -365,8 +366,9 @@
             <li><span>1</span><div><strong>选中控件</strong><p>按住 Shift 框选，或开启多选模式后逐个点选，至少选中两个控件。</p></div></li>
             <li><span>2</span><div><strong>进入对齐</strong><p>点击工具栏上的“对齐”按钮。</p></div></li>
             <li><span>3</span><div><strong>选择参照物</strong><p>按提示“请选择参照物...”，在预览中点击一个参照控件。</p></div></li>
-            <li><span>4</span><div><strong>选择对齐方式</strong><p>水平中线对齐、垂直中线对齐、左对齐、右对齐、顶对齐、底对齐或尺寸对齐。</p></div></li>
+            <li><span>4</span><div><strong>选择对齐方式</strong><p>水平中线对齐、垂直中线对齐、左对齐、右对齐、顶对齐、底对齐、尺寸对齐、水平等距排列或垂直等距排列。</p></div></li>
           </ol>
+          <p>水平等距排列和垂直等距排列以参照控件为起点，把其余选中控件排在参照控件同侧并等间距分布：参照控件位置不变，最远端控件的外沿保持不动。</p>
           <div class="wiki-note">
             <i data-lucide="info" aria-hidden="true"></i>
             <p>对齐对普通按键、鼠标、指示器、文本、序列式监听、瀑布流、KPS 计数器、手柄控件和 Hitbox 控件都有效，操作同样会记入撤回历史。</p>
