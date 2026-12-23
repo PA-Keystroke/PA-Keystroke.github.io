@@ -575,7 +575,7 @@
           <h3>本机与推流覆盖层</h3>
           <p>覆盖层分成两个独立开关，可以单独使用，也可以同时开启：</p>
           <ul class="plain-list">
-            <li><strong>本机覆盖层</strong>：只影响你眼前的画面。开启后本机看不到覆盖层，OBS 中仍然正常显示。</li>
+            <li><strong>本机覆盖层</strong>：只影响你眼前的画面，不会出现在 OBS 的窗口列表里。开启后本机看不到覆盖层，OBS 中仍然正常显示。</li>
             <li><strong>推流覆盖层</strong>：只影响 OBS 的窗口捕获。开启后推流画面变透明，本机仍可继续查看。</li>
           </ul>
           <p>开关切换时使用渐隐渐显动画。推流覆盖层会保留一个常驻窗口供 OBS 捕获，关闭并重新打开 OBS 后仍可继续获取画面。</p>
@@ -605,9 +605,9 @@
           </ol>
           <div class="wiki-warning">
             <i data-lucide="triangle-alert" aria-hidden="true"></i>
-            <p>不要选择 PA Keystroke 设置主窗口，应选择独立的 <code>PA Keystroke Overlay</code>。</p>
+            <p>不要选择 PA Keystroke 设置主窗口，应选择独立的 <code>PA Keystroke Overlay</code>。本机覆盖层不会出现在 OBS 的窗口列表中。</p>
           </div>
-          <p>如果启用了“本机覆盖层”隐藏，窗口不会出现在你的屏幕上，但仍可通过窗口捕获获取画面。如果启用了“推流覆盖层”隐藏，OBS 中的画面会变透明，关闭隐藏后恢复。请确保使用“窗口捕获”，不要使用“显示器采集”。</p>
+本机覆盖层不会出现在 OBS 的窗口列表中，也不影响推流覆盖层的捕获。
         </section>
 
         <section class="wiki-section" id="updates">
